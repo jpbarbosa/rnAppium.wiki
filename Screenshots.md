@@ -6,4 +6,4 @@
 
 ### iOS Simulador And Android Emulator (locally)
 
-![iOS Simulador And Android Emulator](images/ios-simulador-and-android-emulator.png)
+![iOS Simulador And Android Emulator](images/ios-simulador-and-android-emulator.jpg)
